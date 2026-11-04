@@ -1,0 +1,19 @@
+
+[
+    {
+        "idRoadSurface": 1,
+        "roadSurface": "Dry"
+    },
+    {
+        "idRoadSurface": 2,
+        "roadSurface": "Icy"
+    },
+    {
+        "idRoadSurface": 3,
+        "roadSurface": "Muddy"
+    },
+    {
+        "idRoadSurface": 4,
+        "roadSurface": "Wet"
+    }
+]

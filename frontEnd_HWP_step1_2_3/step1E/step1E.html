@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Driving experiences - JSON</title>
+<script>
+
+let experiences=[{"idExperience":1,"date":"2026-10-12","departureTime":"08:15","arrivalTime":"09:40","kilometres":74.5,"idWeather":1,"idRoadSurface":1,"idSpeedLimit":7,"idMood":2},{"idExperience":2,"date":"2026-10-19","departureTime":"17:30","arrivalTime":"18:05","kilometres":12.3,"idWeather":3,"idRoadSurface":4,"idSpeedLimit":2,"idMood":5},{"idExperience":3,"date":"2026-11-02","departureTime":"19:00","arrivalTime":"20:10","kilometres":48,"idWeather":4,"idRoadSurface":4,"idSpeedLimit":4,"idMood":4}];
+
+console.log(experiences);
+
+let weathers=[{"idWeather":1,"weather":"Sunny"},{"idWeather":2,"weather":"Cloudy"},{"idWeather":3,"weather":"Rainy"},{"idWeather":4,"weather":"Foggy"},{"idWeather":5,"weather":"Snowy"},{"idWeather":6,"weather":"Stormy"},{"idWeather":7,"weather":"Windy"}];
+
+console.log(weathers);
+
+let roadSurfaces=[{"idRoadSurface":1,"roadSurface":"Dry"},{"idRoadSurface":2,"roadSurface":"Icy"},{"idRoadSurface":3,"roadSurface":"Muddy"},{"idRoadSurface":4,"roadSurface":"Wet"}];
+
+console.log(roadSurfaces);
+
+let speedLimits=[{"idSpeedLimit":1,"speedLimit":30},{"idSpeedLimit":2,"speedLimit":50},{"idSpeedLimit":3,"speedLimit":70},{"idSpeedLimit":4,"speedLimit":80},{"idSpeedLimit":5,"speedLimit":90},{"idSpeedLimit":6,"speedLimit":110},{"idSpeedLimit":7,"speedLimit":130}];
+
+console.log(speedLimits);
+
+let moods=[{"idMood":1,"mood":"Calm"},{"idMood":2,"mood":"Confident"},{"idMood":3,"mood":"Focused"},{"idMood":4,"mood":"Tired"},{"idMood":5,"mood":"Stressed"},{"idMood":6,"mood":"Anxious"},{"idMood":7,"mood":"Irritated"}];
+
+console.log(moods);
+</script>
+</head>
+<body>
+    <h1>Driving experiences</h1>
+    <p>Open the browser console (F12) to see the JSON data.</p>
+</body>
+</html>
